@@ -1,0 +1,54 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Swap site logo to new generated PNG assets",
+  "requirements": [
+    {
+      "id": "REQ-23",
+      "summary": "Add newly generated web-optimized PNG logo assets (512x512 and 128x128) under frontend/public/assets/generated derived from IMG_20260210_165136.jpg.",
+      "acceptanceCriteria": [
+        "The repository contains new logo PNG assets in frontend/public/assets/generated derived from IMG_20260210_165136.jpg.",
+        "The generated assets include a 512x512 and a 128x128 square logo variant.",
+        "The generated assets are optimized for web delivery (compressed PNGs)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/ma-logo-mark-20260210.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the square-cropped, transparent-background, web-optimized 512x512 PNG generated from IMG_20260210_165136.jpg at this exact path."
+        },
+        {
+          "path": "frontend/public/assets/generated/ma-logo-mark-20260210.dim_128x128.png",
+          "operation": "create",
+          "description": "Add the square-cropped, transparent-background, web-optimized 128x128 PNG generated from IMG_20260210_165136.jpg at this exact path."
+        }
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "summary": "Point brandAssets and the header logo rendering to the newly generated logo asset paths and remove old logo path references.",
+      "acceptanceCriteria": [
+        "frontend/src/content/brandAssets.ts points to the new logo asset paths under /assets/generated/ (not the previous ones).",
+        "The header (frontend/src/components/layout/HeaderNav.tsx) displays the new logo image and the alt text remains in English and includes the company name from frontend/src/content/companyContent.ts (e.g., \"M.A Constructions logo\").",
+        "A project-wide search finds no remaining references to the previous logo asset paths (e.g., /assets/generated/ma-logo-mark.dim_512x512.png and /assets/generated/ma-logo-mark.dim_128x128.png) after the update."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/content/brandAssets.ts",
+          "operation": "modify",
+          "description": "Update brandAssets.logo.primary and brandAssets.logo.small to point to /assets/generated/ma-logo-mark-20260210.dim_512x512.png and /assets/generated/ma-logo-mark-20260210.dim_128x128.png so all logo usages switch to the new assets."
+        },
+        {
+          "path": "frontend/public/assets/generated/ma-logo-mark.dim_512x512.png",
+          "operation": "delete",
+          "description": "Remove the previous generated 512x512 logo asset to help ensure a project-wide search and future edits do not keep referencing the old path."
+        },
+        {
+          "path": "frontend/public/assets/generated/ma-logo-mark.dim_128x128.png",
+          "operation": "delete",
+          "description": "Remove the previous generated 128x128 logo asset to help ensure a project-wide search and future edits do not keep referencing the old path."
+        }
+      ]
+    }
+  ]
+}

@@ -1,2 +1,3 @@
-# construction-company-marketing-website-pages-projects-gallery-contact-form
-Exported from Caffeine project: Construction company marketing website (pages, projects gallery, contact form)
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 15,
+  "summary": "Create a construction company website.",
+  "architectural_notes": [
+    "Company name placeholder/content should be editable via the centralized content configuration layer; set to “M.A Constructions”.",
+    "Centralized content configuration should include and drive the displayed phone numbers (9971332034, 7838178508, 9990725878), email (m.a.constructions.03@gmail.com), and address (C-22/A Okhla vihar Main Road, Okhla Jamia Nagar, New Delhi, Delhi - 110025).",
+    "Team member names/roles (and Lead Foreman experience) should be editable via the centralized content configuration layer so About/Team section updates don’t require code changes.",
+    "Business hours should be editable via the centralized content configuration layer and drive wherever hours are displayed across the site."
+  ],
+  "known_issues": [
+    "User reports the deployed site is showing an incorrect company logo image (not the one they intended), suggesting the wrong asset was used or updated."
+  ],
+  "isFixRequest": true,
+  "imageRequirements": "## Required Images\n- Square-cropped version of the uploaded logo with transparent background (ma-logo-mark-20260210.dim_512x512.png)\n- Square-cropped version of the uploaded logo with transparent background (ma-logo-mark-20260210.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-construction-company-marketing-website-with-core-pages-home-services-projects-about-and-contact-accessible-from-a-persistent-header-navigation-and-footer",
+      "title": "Create a responsive construction company marketing website with core pages: Home, Services, Projects, About, and Contact, accessible from a persistent header navigation and footer.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-coherent-visual-theme-suitable-for-a-construction-company-colors-typography-spacing-and-section-layout-and-apply-it-consistently-across-all-pages",
+      "title": "Implement a coherent visual theme suitable for a construction company (colors, typography, spacing, and section layout) and apply it consistently across all pages.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-with-common-conversion-focused-sections-hero-with-primary-call-to-action-summary-of-services-featured-projects-preview-testimonials-block-and-a-final-cta-leading-to-the-contact-page",
+      "title": "Build the Home page with common conversion-focused sections: hero with primary call-to-action, summary of services, featured projects preview, testimonials block, and a final CTA leading to the Contact page.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-services-page-with-a-structured-list-of-offered-services-e-g-residential-commercial-renovations-roofing-concrete-project-management-using-reusable-service-card-section-components",
+      "title": "Build the Services page with a structured list of offered services (e.g., residential, commercial, renovations, roofing, concrete, project management) using reusable service card/section components.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-projects-page-as-a-portfolio-gallery-with-project-cards-and-a-project-detail-view-modal-or-dedicated-route-showing-a-larger-image-description-and-basic-metadata-location-year-scope-using-placeholder-data",
+      "title": "Build the Projects page as a portfolio/gallery with project cards and a project detail view (modal or dedicated route) showing a larger image, description, and basic metadata (location, year, scope) using placeholder data.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-about-page-with-company-story-values-safety-quality-highlights-certifications-placeholders-and-a-small-team-section-names-roles-as-placeholders",
+      "title": "Build the About page with company story, values/safety/quality highlights, certifications placeholders, and a small team section (names/roles as placeholders).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-page-with-a-validated-contact-quote-request-form-name-email-phone-service-needed-message-and-display-submission-success-failure-states",
+      "title": "Build the Contact page with a validated contact/quote request form (name, email, phone, service needed, message) and display submission success/failure states.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-admin-page-in-the-frontend-that-uses-internet-identity-authentication-to-allow-viewing-the-list-of-contact-submissions-and-viewing-submission-details",
+      "title": "Add an Admin page in the frontend that uses Internet Identity authentication to allow viewing the list of contact submissions and viewing submission details.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-site-wide-seo-accessibility-basics-document-titles-per-route-semantic-headings-keyboard-navigable-menus-and-appropriate-alt-text-for-images",
+      "title": "Add site-wide SEO/accessibility basics: document titles per route, semantic headings, keyboard-navigable menus, and appropriate alt text for images.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-simple-content-configuration-layer-constants-data-file-to-centralize-editable-company-placeholders-company-name-phone-email-address-service-area-services-list-projects-list-testimonials-used-across-pages",
+      "title": "Create a simple content configuration layer (constants/data file) to centralize editable company placeholders (company name, phone, email, address/service area, services list, projects list, testimonials) used across pages.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-centralized-company-content-configuration-so-the-company-name-is-exactly-m-a-constructions-and-ensure-this-updated-name-appears-consistently-anywhere-the-site-renders-the-company-name-including-header-branding-footer-copyright-branding-image-alt-text-that-includes-the-company-name-and-browser-document-titles",
+      "title": "Update the centralized company content configuration so the company name is exactly “M.A Constructions”, and ensure this updated name appears consistently anywhere the site renders the company name (including header branding, footer copyright/branding, image alt text that includes the company name, and browser document titles).",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-centralized-company-content-configuration-frontend-src-content-companycontent-ts-so-the-company-contact-details-match-the-user-provided-values-phone-numbers-9971332034-7838178508-9990725878-email-m-a-constructions-03-gmail-com-address-c-22-a-okhla-vihar-main-road-okhla-jamia-nagar-new-delhi-delhi-110025",
+      "title": "Update the centralized company content configuration (frontend/src/content/companyContent.ts) so the company contact details match the user-provided values: phone numbers = 9971332034, 7838178508, 9990725878; email = m.a.constructions.03@gmail.com; address = C-22/A Okhla vihar Main Road, Okhla Jamia Nagar, New Delhi, Delhi - 110025.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-updated-contact-details-all-three-phone-numbers-the-updated-gmail-address-and-the-updated-address-render-correctly-and-consistently-anywhere-contact-info-is-shown-including-at-minimum-the-contact-page-and-the-footer-update-any-user-facing-labels-so-the-physical-location-is-labeled-as-an-address-english-text",
+      "title": "Ensure the updated contact details (all three phone numbers, the updated Gmail address, and the updated address) render correctly and consistently anywhere contact info is shown, including at minimum the Contact page and the footer; update any user-facing labels so the physical location is labeled as an address (English text).",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-page-team-data-in-frontend-src-content-companycontent-ts-so-the-team-member-with-role-founder-ceo-has-the-name-mohammad-ansar",
+      "title": "Update the About page team data in frontend/src/content/companyContent.ts so the team member with role \"Founder & CEO\" has the name \"Mohammad Ansar\".",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-page-team-data-in-frontend-src-content-companycontent-ts-so-the-team-member-with-role-project-manager-has-the-name-mohammad-suhail",
+      "title": "Update the About page team data in frontend/src/content/companyContent.ts so the team member with role \"Project Manager\" has the name \"Mohammad Suhail\".",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-page-team-data-in-frontend-src-content-companycontent-ts-so-the-team-member-with-role-lead-foreman-has-the-name-mohammad-salman-and-the-bio-experience-text-reflects-5-years-of-experience",
+      "title": "Update the About page team data in frontend/src/content/companyContent.ts so the team member with role \"Lead Foreman\" has the name \"Mohammad Salman\" and the bio/experience text reflects 5 years of experience.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-centralized-content-configuration-frontend-src-content-companycontent-ts-to-include-business-hours-as-an-editable-field-and-set-its-value-to-exactly-monday-to-friday-11-am-to-6-pm",
+      "title": "Update the centralized content configuration (frontend/src/content/companyContent.ts) to include Business Hours as an editable field, and set its value to exactly: \"Monday to Friday 11 am to 6 pm\".",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-hardcoded-business-hours-block-on-the-contact-page-with-the-value-from-the-centralized-company-content-and-render-only-the-updated-hours-in-english",
+      "title": "Replace the hardcoded Business Hours block on the Contact page with the value from the centralized company content, and render only the updated hours in English.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-user-uploaded-logo-image-m-a-jpg-to-the-frontend-as-static-assets-under-frontend-public-assets-generated-producing-web-optimized-png-variants-suitable-for-use-as-the-site-logo-including-a-square-mark",
+      "title": "Add the user-uploaded logo image (M.A.jpg) to the frontend as static assets under frontend/public/assets/generated, producing web-optimized PNG variants suitable for use as the site logo (including a square mark).",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-header-branding-to-use-the-new-logo-asset-instead-of-the-current-assets-generated-logo-mark-dim-512x512-png-and-ensure-the-logo-alt-text-remains-in-english-and-includes-the-company-name-from-frontend-src-content-companycontent-ts",
+      "title": "Update the header branding to use the new logo asset instead of the current /assets/generated/logo-mark.dim_512x512.png, and ensure the logo alt text remains in English and includes the company name from frontend/src/content/companyContent.ts.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-there-are-no-remaining-references-in-the-frontend-codebase-to-the-old-logo-asset-path-assets-generated-logo-mark-dim-512x512-png-after-switching-to-the-new-logo",
+      "title": "Ensure there are no remaining references in the frontend codebase to the old logo asset path (/assets/generated/logo-mark.dim_512x512.png) after switching to the new logo.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-web-optimized-png-logo-assets-from-the-user-uploaded-image-img-20260210-165136-jpg-and-add-them-as-static-files-under-frontend-public-assets-generated",
+      "title": "Generate web-optimized PNG logo assets from the user-uploaded image (IMG_20260210_165136.jpg) and add them as static files under frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-frontend-to-use-the-newly-generated-logo-assets-everywhere-the-site-renders-the-company-logo-by-updating-frontend-src-content-brandassets-ts-and-ensuring-the-header-logo-renders-the-new-assets",
+      "title": "Update the frontend to use the newly generated logo assets everywhere the site renders the company logo by updating frontend/src/content/brandAssets.ts and ensuring the header logo renders the new assets.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a construction company website (core site/pages and content).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Implement backend support for storing contact/quote submissions in the Motoko single-actor canister, including creating a submission, listing submissions for authenticated admins, and reading an individual submission by id.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Update site-wide company name content to “M.A Constructions”.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Update centralized content configuration with new contact phone numbers, email (Gmail), and physical address for M.A Constructions and ensure it appears consistently across the site (header/footer/contact page).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Update About/Team section content: set Founder & CEO to Mohammad Ansar; Project Manager to Mohammad Suhail; Lead Foreman to Mohammad Salman with 5 years experience.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Update displayed Business Hours to “Monday to Friday 11 am to 6 pm” (and ensure it is editable via centralized content configuration).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Update/replace the site’s business logo with the user-provided logo asset and apply it wherever the logo is used (e.g., header/footer/branding).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Construction company marketing website (pages, projects gallery, contact form)",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

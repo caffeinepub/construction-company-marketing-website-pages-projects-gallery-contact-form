@@ -1,0 +1,41 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-generate-web-optimized-png-logo-assets-from-the-user-uploaded-image-img-20260210-165136-jpg-and-add-them-as-static-files-under-frontend-public-assets-generated",
+      "featureTitle": "Generate web-optimized PNG logo assets from the user-uploaded image (IMG_20260210_165136.jpg) and add them as static files under frontend/public/assets/generated.",
+      "files": [],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-frontend-to-use-the-newly-generated-logo-assets-everywhere-the-site-renders-the-company-logo-by-updating-frontend-src-content-brandassets-ts-and-ensuring-the-header-logo-renders-the-new-assets",
+      "featureTitle": "Update the frontend to use the newly generated logo assets everywhere the site renders the company logo by updating frontend/src/content/brandAssets.ts and ensuring the header logo renders the new assets.",
+      "files": [
+        "frontend/src/content/brandAssets.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-24"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

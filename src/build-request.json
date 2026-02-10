@@ -1,0 +1,70 @@
+{
+  "kind": "build_request",
+  "title": "Replace site logo with newly uploaded company logo image",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-23",
+      "text": "Generate web-optimized PNG logo assets from the user-uploaded image (IMG_20260210_165136.jpg) and add them as static files under frontend/public/assets/generated.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-logo-1"
+        ],
+        "quotes": [
+          "Change company logo image to. - This company logo image."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The repository contains new logo PNG assets in frontend/public/assets/generated derived from IMG_20260210_165136.jpg.",
+        "The generated assets include a 512x512 and a 128x128 square logo variant.",
+        "The generated assets are optimized for web delivery (compressed PNGs)."
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "text": "Update the frontend to use the newly generated logo assets everywhere the site renders the company logo by updating frontend/src/content/brandAssets.ts and ensuring the header logo renders the new assets.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-logo-1"
+        ],
+        "quotes": [
+          "Change company logo image to. - This company logo image."
+        ]
+      },
+      "acceptanceCriteria": [
+        "frontend/src/content/brandAssets.ts points to the new logo asset paths under /assets/generated/ (not the previous ones).",
+        "The header (frontend/src/components/layout/HeaderNav.tsx) displays the new logo image and the alt text remains in English and includes the company name from frontend/src/content/companyContent.ts (e.g., \"M.A Constructions logo\").",
+        "A project-wide search finds no remaining references to the previous logo asset paths (e.g., /assets/generated/ma-logo-mark.dim_512x512.png and /assets/generated/ma-logo-mark.dim_128x128.png) after the update."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend immutable paths must not be edited: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui.",
+    "Store logo assets as static files in frontend/public/assets/generated (do not serve images via the backend).",
+    "Use English for any user-facing text."
+  ],
+  "nonGoals": [
+    "Do not change company name, contact details, services, projects, testimonials, or team content.",
+    "Do not modify backend canister logic or data schemas.",
+    "Do not redesign the site theme/layout beyond what is required to swap the logo assets."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Square-cropped version of the uploaded logo with transparent background (ma-logo-mark-20260210.dim_512x512.png)",
+      "Square-cropped version of the uploaded logo with transparent background (ma-logo-mark-20260210.dim_128x128.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
